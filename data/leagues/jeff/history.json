@@ -1254,7 +1254,7 @@
     "length": 2
    },
    "totalPoints": {
-    "a": 964.4,
+    "a": 964.65,
     "b": 905.69
    },
    "biggestWin": {
@@ -1266,14 +1266,14 @@
     "gameId": "2024-11-4",
     "margin": 3.84
    },
-   "avgMargin": 26.35,
+   "avgMargin": 26.31,
    "games": [
     {
      "gameId": "2026-11-3",
      "year": 2026,
      "week": 11,
      "tag": null,
-     "aPoints": 131.21,
+     "aPoints": 131.46,
      "bPoints": 172.9
     },
     {
@@ -2317,7 +2317,7 @@
    "t": 0,
    "winPct": 0.5897,
    "pf": 5978.51,
-   "pa": 5730.77,
+   "pa": 5731.02,
    "ppg": 153.3,
    "maxPoints": 6801.62,
    "efficiency": 0.879,
@@ -2372,10 +2372,10 @@
    "l": 21,
    "t": 0,
    "winPct": 0.4615,
-   "pf": 5971.29,
+   "pf": 5971.54,
    "pa": 5873.36,
-   "ppg": 153.11,
-   "maxPoints": 6668.93,
+   "ppg": 153.12,
+   "maxPoints": 6669.18,
    "efficiency": 0.8954,
    "streak": "L1",
    "allPlay": {
