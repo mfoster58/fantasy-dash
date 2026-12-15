@@ -46,7 +46,7 @@
    "year": 2026,
    "leagueId": "1388299227519537152",
    "status": "in_season",
-   "lastScoredWeek": 13,
+   "lastScoredWeek": 14,
    "playoffWeekStart": 15,
    "honors": {
     "champion": null,
@@ -260,16 +260,16 @@
   "1000275735010959360|863563957724663808": {
    "a": "1000275735010959360",
    "b": "863563957724663808",
-   "aWins": 4,
+   "aWins": 5,
    "bWins": 4,
    "ties": 0,
    "streak": {
     "holder": "1000275735010959360",
-    "length": 1
+    "length": 2
    },
    "totalPoints": {
-    "a": 1033.96,
-    "b": 1065.64
+    "a": 1205.8,
+    "b": 1200.58
    },
    "biggestWin": {
     "gameId": "2026-5-2",
@@ -280,8 +280,16 @@
     "gameId": "2024-11-2",
     "margin": 6.04
    },
-   "avgMargin": 31.3,
+   "avgMargin": 31.92,
    "games": [
+    {
+     "gameId": "2026-14-2",
+     "year": 2026,
+     "week": 14,
+     "tag": null,
+     "aPoints": 171.84,
+     "bPoints": 134.94
+    },
     {
      "gameId": "2026-5-2",
      "year": 2026,
@@ -494,27 +502,35 @@
    "a": "1000568939073609728",
    "b": "1000601364948459520",
    "aWins": 4,
-   "bWins": 2,
+   "bWins": 3,
    "ties": 0,
    "streak": {
     "holder": "1000601364948459520",
-    "length": 1
+    "length": 2
    },
    "totalPoints": {
-    "a": 776.16,
-    "b": 754.44
+    "a": 896.24,
+    "b": 901.02
    },
    "biggestWin": {
-    "gameId": "2023-10-5",
+    "gameId": "2026-14-3",
     "winner": "1000601364948459520",
-    "margin": 25.84
+    "margin": 26.5
    },
    "closest": {
     "gameId": "2024-2-4",
     "margin": 10.12
    },
-   "avgMargin": 16.15,
+   "avgMargin": 17.63,
    "games": [
+    {
+     "gameId": "2026-14-3",
+     "year": 2026,
+     "week": 14,
+     "tag": null,
+     "aPoints": 120.08,
+     "bPoints": 146.58
+    },
     {
      "gameId": "2026-5-3",
      "year": 2026,
@@ -1390,16 +1406,16 @@
   "1000272352581705728|1001986687221882880": {
    "a": "1000272352581705728",
    "b": "1001986687221882880",
-   "aWins": 3,
+   "aWins": 4,
    "bWins": 2,
    "ties": 0,
    "streak": {
-    "holder": "1001986687221882880",
+    "holder": "1000272352581705728",
     "length": 1
    },
    "totalPoints": {
-    "a": 636.42,
-    "b": 719.06
+    "a": 793.1,
+    "b": 847.6
    },
    "biggestWin": {
     "gameId": "2026-5-4",
@@ -1410,8 +1426,16 @@
     "gameId": "2024-9-1",
     "margin": 25.92
    },
-   "avgMargin": 56.34,
+   "avgMargin": 51.64,
    "games": [
+    {
+     "gameId": "2026-14-4",
+     "year": 2026,
+     "week": 14,
+     "tag": null,
+     "aPoints": 156.68,
+     "bPoints": 128.54
+    },
     {
      "gameId": "2026-5-4",
      "year": 2026,
@@ -3340,16 +3364,16 @@
   "1000666077673689088|863940534799044608": {
    "a": "1000666077673689088",
    "b": "863940534799044608",
-   "aWins": 3,
+   "aWins": 4,
    "bWins": 2,
    "ties": 0,
    "streak": {
     "holder": "1000666077673689088",
-    "length": 2
+    "length": 3
    },
    "totalPoints": {
-    "a": 731.78,
-    "b": 640.52
+    "a": 855.34,
+    "b": 749.44
    },
    "biggestWin": {
     "gameId": "2026-5-5",
@@ -3360,8 +3384,16 @@
     "gameId": "2023-9-2",
     "margin": 2.24
    },
-   "avgMargin": 26.56,
+   "avgMargin": 24.57,
    "games": [
+    {
+     "gameId": "2026-14-5",
+     "year": 2026,
+     "week": 14,
+     "tag": null,
+     "aPoints": 123.56,
+     "bPoints": 108.92
+    },
     {
      "gameId": "2026-5-5",
      "year": 2026,
@@ -3912,27 +3944,35 @@
    "a": "1000275745870032896",
    "b": "1208320447578386432",
    "aWins": 0,
-   "bWins": 2,
+   "bWins": 3,
    "ties": 0,
    "streak": {
     "holder": "1208320447578386432",
-    "length": 2
+    "length": 3
    },
    "totalPoints": {
-    "a": 279.32,
-    "b": 300.84
+    "a": 392.4,
+    "b": 470.88
    },
    "biggestWin": {
-    "gameId": "2026-5-1",
+    "gameId": "2026-14-1",
     "winner": "1208320447578386432",
-    "margin": 11.64
+    "margin": 56.96
    },
    "closest": {
     "gameId": "2025-6-2",
     "margin": 9.88
    },
-   "avgMargin": 10.76,
+   "avgMargin": 26.16,
    "games": [
+    {
+     "gameId": "2026-14-1",
+     "year": 2026,
+     "week": 14,
+     "tag": null,
+     "aPoints": 113.08,
+     "bPoints": 170.04
+    },
     {
      "gameId": "2026-5-1",
      "year": 2026,
@@ -4095,26 +4135,26 @@
    "rank": 1,
    "seasons": 4,
    "w": 36,
-   "l": 19,
+   "l": 20,
    "t": 0,
-   "winPct": 0.6545,
-   "pf": 8175.9,
-   "pa": 7421.88,
-   "ppg": 148.65,
-   "maxPoints": 8920.52,
-   "efficiency": 0.9165,
-   "streak": "L2",
+   "winPct": 0.6429,
+   "pf": 8304.44,
+   "pa": 7578.56,
+   "ppg": 148.29,
+   "maxPoints": 9071.46,
+   "efficiency": 0.9154,
+   "streak": "L3",
    "allPlay": {
-    "w": 332,
-    "l": 163,
+    "w": 336,
+    "l": 168,
     "t": 0,
-    "pct": 0.6707
+    "pct": 0.6667
    },
    "weeklyHighs": 14,
    "titles": 1,
    "runnerUps": 1,
    "thirds": 0,
-   "playoffApps": 3,
+   "playoffApps": 4,
    "playoffWins": 4,
    "toiletBowls": 0
   },
@@ -4122,27 +4162,27 @@
    "userId": "1000275735010959360",
    "rank": 2,
    "seasons": 4,
-   "w": 31,
+   "w": 32,
    "l": 24,
    "t": 0,
-   "winPct": 0.5636,
-   "pf": 7647.16,
-   "pa": 7531.8,
-   "ppg": 139.04,
-   "maxPoints": 8531.12,
-   "efficiency": 0.8964,
-   "streak": "W5",
+   "winPct": 0.5714,
+   "pf": 7819,
+   "pa": 7666.74,
+   "ppg": 139.63,
+   "maxPoints": 8713.86,
+   "efficiency": 0.8973,
+   "streak": "W6",
    "allPlay": {
-    "w": 283,
+    "w": 292,
     "l": 212,
     "t": 0,
-    "pct": 0.5717
+    "pct": 0.5794
    },
-   "weeklyHighs": 5,
+   "weeklyHighs": 6,
    "titles": 0,
    "runnerUps": 0,
    "thirds": 1,
-   "playoffApps": 2,
+   "playoffApps": 3,
    "playoffWins": 1,
    "toiletBowls": 0
   },
@@ -4151,26 +4191,26 @@
    "rank": 3,
    "seasons": 4,
    "w": 30,
-   "l": 25,
+   "l": 26,
    "t": 0,
-   "winPct": 0.5455,
-   "pf": 7472.78,
-   "pa": 7332.62,
-   "ppg": 135.87,
-   "maxPoints": 8326.24,
-   "efficiency": 0.8975,
-   "streak": "W3",
+   "winPct": 0.5357,
+   "pf": 7592.86,
+   "pa": 7479.2,
+   "ppg": 135.59,
+   "maxPoints": 8460.92,
+   "efficiency": 0.8974,
+   "streak": "L1",
    "allPlay": {
-    "w": 257,
-    "l": 238,
+    "w": 259,
+    "l": 245,
     "t": 0,
-    "pct": 0.5192
+    "pct": 0.5139
    },
    "weeklyHighs": 5,
    "titles": 0,
    "runnerUps": 1,
    "thirds": 1,
-   "playoffApps": 3,
+   "playoffApps": 4,
    "playoffWins": 5,
    "toiletBowls": 0
   },
@@ -4179,20 +4219,20 @@
    "rank": 4,
    "seasons": 4,
    "w": 29,
-   "l": 26,
+   "l": 27,
    "t": 0,
-   "winPct": 0.5273,
-   "pf": 7438.34,
-   "pa": 7564.5,
+   "winPct": 0.5179,
+   "pf": 7573.28,
+   "pa": 7736.34,
    "ppg": 135.24,
-   "maxPoints": 8190.46,
-   "efficiency": 0.9082,
-   "streak": "W2",
+   "maxPoints": 8359.6,
+   "efficiency": 0.9059,
+   "streak": "L1",
    "allPlay": {
-    "w": 250,
-    "l": 245,
+    "w": 255,
+    "l": 249,
     "t": 0,
-    "pct": 0.5051
+    "pct": 0.506
    },
    "weeklyHighs": 4,
    "titles": 0,
@@ -4207,20 +4247,20 @@
    "rank": 5,
    "seasons": 4,
    "w": 29,
-   "l": 26,
+   "l": 27,
    "t": 0,
-   "winPct": 0.5273,
-   "pf": 7326.46,
-   "pa": 7094.94,
-   "ppg": 133.21,
-   "maxPoints": 8279.76,
-   "efficiency": 0.8849,
-   "streak": "L1",
+   "winPct": 0.5179,
+   "pf": 7439.54,
+   "pa": 7264.98,
+   "ppg": 132.85,
+   "maxPoints": 8401.54,
+   "efficiency": 0.8855,
+   "streak": "L2",
    "allPlay": {
-    "w": 248,
-    "l": 247,
+    "w": 249,
+    "l": 255,
     "t": 0,
-    "pct": 0.501
+    "pct": 0.494
    },
    "weeklyHighs": 2,
    "titles": 1,
@@ -4234,27 +4274,27 @@
    "userId": "1000666077673689088",
    "rank": 6,
    "seasons": 4,
-   "w": 27,
+   "w": 28,
    "l": 28,
    "t": 0,
-   "winPct": 0.4909,
-   "pf": 7291.54,
-   "pa": 7087.34,
-   "ppg": 132.57,
-   "maxPoints": 8176.92,
-   "efficiency": 0.8917,
-   "streak": "L2",
+   "winPct": 0.5,
+   "pf": 7415.1,
+   "pa": 7196.26,
+   "ppg": 132.41,
+   "maxPoints": 8305.38,
+   "efficiency": 0.8928,
+   "streak": "W1",
    "allPlay": {
-    "w": 242,
-    "l": 253,
+    "w": 245,
+    "l": 259,
     "t": 0,
-    "pct": 0.4889
+    "pct": 0.4861
    },
    "weeklyHighs": 6,
    "titles": 1,
    "runnerUps": 0,
    "thirds": 0,
-   "playoffApps": 1,
+   "playoffApps": 2,
    "playoffWins": 3,
    "toiletBowls": 1
   },
@@ -4262,21 +4302,21 @@
    "userId": "1000272352581705728",
    "rank": 7,
    "seasons": 4,
-   "w": 27,
+   "w": 28,
    "l": 28,
    "t": 0,
-   "winPct": 0.4909,
-   "pf": 6840.88,
-   "pa": 7319.78,
-   "ppg": 124.38,
-   "maxPoints": 7726.34,
-   "efficiency": 0.8854,
-   "streak": "W1",
+   "winPct": 0.5,
+   "pf": 6997.56,
+   "pa": 7448.32,
+   "ppg": 124.96,
+   "maxPoints": 7893.72,
+   "efficiency": 0.8865,
+   "streak": "W2",
    "allPlay": {
-    "w": 201,
-    "l": 294,
+    "w": 208,
+    "l": 296,
     "t": 0,
-    "pct": 0.4061
+    "pct": 0.4127
    },
    "weeklyHighs": 3,
    "titles": 0,
@@ -4290,27 +4330,27 @@
    "userId": "1000601364948459520",
    "rank": 8,
    "seasons": 4,
-   "w": 25,
+   "w": 26,
    "l": 30,
    "t": 0,
-   "winPct": 0.4545,
-   "pf": 7377.54,
-   "pa": 7233.56,
-   "ppg": 134.14,
-   "maxPoints": 8281.16,
-   "efficiency": 0.8909,
-   "streak": "W2",
+   "winPct": 0.4643,
+   "pf": 7524.12,
+   "pa": 7353.64,
+   "ppg": 134.36,
+   "maxPoints": 8436.14,
+   "efficiency": 0.8919,
+   "streak": "W3",
    "allPlay": {
-    "w": 239,
-    "l": 256,
+    "w": 245,
+    "l": 259,
     "t": 0,
-    "pct": 0.4828
+    "pct": 0.4861
    },
    "weeklyHighs": 11,
    "titles": 0,
    "runnerUps": 0,
    "thirds": 0,
-   "playoffApps": 1,
+   "playoffApps": 2,
    "playoffWins": 0,
    "toiletBowls": 0
   },
@@ -4319,20 +4359,20 @@
    "rank": 9,
    "seasons": 4,
    "w": 17,
-   "l": 38,
+   "l": 39,
    "t": 0,
-   "winPct": 0.3091,
-   "pf": 6982.7,
-   "pa": 7573.52,
-   "ppg": 126.96,
-   "maxPoints": 7945.86,
-   "efficiency": 0.8788,
-   "streak": "L4",
+   "winPct": 0.3036,
+   "pf": 7091.62,
+   "pa": 7697.08,
+   "ppg": 126.64,
+   "maxPoints": 8074.28,
+   "efficiency": 0.8783,
+   "streak": "L5",
    "allPlay": {
     "w": 204,
-    "l": 291,
+    "l": 300,
     "t": 0,
-    "pct": 0.4121
+    "pct": 0.4048
    },
    "weeklyHighs": 3,
    "titles": 0,
@@ -4346,27 +4386,27 @@
    "userId": "1208320447578386432",
    "rank": 10,
    "seasons": 2,
-   "w": 12,
+   "w": 13,
    "l": 15,
    "t": 0,
-   "winPct": 0.4444,
-   "pf": 3547.98,
-   "pa": 3644,
-   "ppg": 131.41,
-   "maxPoints": 3981.26,
-   "efficiency": 0.8912,
-   "streak": "L3",
+   "winPct": 0.4643,
+   "pf": 3718.02,
+   "pa": 3757.08,
+   "ppg": 132.79,
+   "maxPoints": 4158.5,
+   "efficiency": 0.8941,
+   "streak": "W1",
    "allPlay": {
-    "w": 114,
-    "l": 129,
+    "w": 122,
+    "l": 130,
     "t": 0,
-    "pct": 0.4691
+    "pct": 0.4841
    },
    "weeklyHighs": 1,
    "titles": 0,
    "runnerUps": 0,
    "thirds": 0,
-   "playoffApps": 0,
+   "playoffApps": 1,
    "playoffWins": 0,
    "toiletBowls": 0
   },
