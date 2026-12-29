@@ -46,7 +46,7 @@
    "year": 2026,
    "leagueId": "1388299227519537152",
    "status": "in_season",
-   "lastScoredWeek": 15,
+   "lastScoredWeek": 16,
    "playoffWeekStart": 15,
    "honors": {
     "champion": null,
@@ -502,27 +502,35 @@
    "a": "1000568939073609728",
    "b": "1000601364948459520",
    "aWins": 4,
-   "bWins": 3,
+   "bWins": 4,
    "ties": 0,
    "streak": {
     "holder": "1000601364948459520",
-    "length": 2
+    "length": 3
    },
    "totalPoints": {
-    "a": 896.24,
-    "b": 901.02
+    "a": 986.52,
+    "b": 1049.18
    },
    "biggestWin": {
-    "gameId": "2026-14-3",
+    "gameId": "2026-16-1",
     "winner": "1000601364948459520",
-    "margin": 26.5
+    "margin": 57.88
    },
    "closest": {
     "gameId": "2024-2-4",
     "margin": 10.12
    },
-   "avgMargin": 17.63,
+   "avgMargin": 22.66,
    "games": [
+    {
+     "gameId": "2026-16-1",
+     "year": 2026,
+     "week": 16,
+     "tag": "SF",
+     "aPoints": 90.28,
+     "bPoints": 148.16
+    },
     {
      "gameId": "2026-14-3",
      "year": 2026,
@@ -585,15 +593,15 @@
    "a": "1000275735010959360",
    "b": "1001986687221882880",
    "aWins": 5,
-   "bWins": 4,
+   "bWins": 5,
    "ties": 0,
    "streak": {
-    "holder": "1000275735010959360",
+    "holder": "1001986687221882880",
     "length": 1
    },
    "totalPoints": {
-    "a": 1324.86,
-    "b": 1422.04
+    "a": 1470.4,
+    "b": 1594.28
    },
    "biggestWin": {
     "gameId": "2024-16-1",
@@ -604,8 +612,16 @@
     "gameId": "2024-4-4",
     "margin": 1.76
    },
-   "avgMargin": 31.3,
+   "avgMargin": 30.84,
    "games": [
+    {
+     "gameId": "2026-16-2",
+     "year": 2026,
+     "week": 16,
+     "tag": "SF",
+     "aPoints": 145.54,
+     "bPoints": 172.24
+    },
     {
      "gameId": "2026-12-2",
      "year": 2026,
@@ -1889,27 +1905,35 @@
    "a": "1000272352581705728",
    "b": "863940534799044608",
    "aWins": 5,
-   "bWins": 2,
+   "bWins": 3,
    "ties": 0,
    "streak": {
-    "holder": "1000272352581705728",
+    "holder": "863940534799044608",
     "length": 1
    },
    "totalPoints": {
-    "a": 891.28,
-    "b": 906.9
+    "a": 993.88,
+    "b": 1059.84
    },
    "biggestWin": {
-    "gameId": "2025-4-1",
+    "gameId": "2026-16-5",
     "winner": "863940534799044608",
-    "margin": 32.4
+    "margin": 50.34
    },
    "closest": {
     "gameId": "2023-5-2",
     "margin": 3.36
    },
-   "avgMargin": 11.62,
+   "avgMargin": 16.46,
    "games": [
+    {
+     "gameId": "2026-16-5",
+     "year": 2026,
+     "week": 16,
+     "tag": "Cons-7th",
+     "aPoints": 102.6,
+     "bPoints": 152.94
+    },
     {
      "gameId": "2026-13-5",
      "year": 2026,
@@ -3507,15 +3531,15 @@
    "a": "1000275745870032896",
    "b": "863563957724663808",
    "aWins": 4,
-   "bWins": 3,
+   "bWins": 4,
    "ties": 0,
    "streak": {
-    "holder": "1000275745870032896",
+    "holder": "863563957724663808",
     "length": 1
    },
    "totalPoints": {
-    "a": 1058.66,
-    "b": 989.5
+    "a": 1158,
+    "b": 1133.68
    },
    "biggestWin": {
     "gameId": "2025-7-2",
@@ -3526,8 +3550,16 @@
     "gameId": "2026-1-5",
     "margin": 3.34
    },
-   "avgMargin": 34.07,
+   "avgMargin": 35.42,
    "games": [
+    {
+     "gameId": "2026-16-4",
+     "year": 2026,
+     "week": 16,
+     "tag": "Toilet Bowl",
+     "aPoints": 99.34,
+     "bPoints": 144.18
+    },
     {
      "gameId": "2026-10-5",
      "year": 2026,
@@ -3909,15 +3941,15 @@
    "a": "1000666077673689088",
    "b": "1208320447578386432",
    "aWins": 2,
-   "bWins": 3,
+   "bWins": 4,
    "ties": 0,
    "streak": {
     "holder": "1208320447578386432",
-    "length": 1
+    "length": 2
    },
    "totalPoints": {
-    "a": 621.1,
-    "b": 642
+    "a": 710.06,
+    "b": 756.2
    },
    "biggestWin": {
     "gameId": "2026-1-1",
@@ -3928,8 +3960,16 @@
     "gameId": "2025-5-3",
     "margin": 7.52
    },
-   "avgMargin": 19.01,
+   "avgMargin": 20.05,
    "games": [
+    {
+     "gameId": "2026-16-3",
+     "year": 2026,
+     "week": 16,
+     "tag": "5th",
+     "aPoints": 88.96,
+     "bPoints": 114.2
+    },
     {
      "gameId": "2026-10-1",
      "year": 2026,
@@ -4187,7 +4227,7 @@
    "runnerUps": 1,
    "thirds": 0,
    "playoffApps": 4,
-   "playoffWins": 5,
+   "playoffWins": 6,
    "toiletBowls": 0
   },
   {
@@ -4383,7 +4423,7 @@
    "runnerUps": 0,
    "thirds": 0,
    "playoffApps": 2,
-   "playoffWins": 0,
+   "playoffWins": 1,
    "toiletBowls": 0
   },
   {
@@ -4439,7 +4479,7 @@
    "runnerUps": 0,
    "thirds": 0,
    "playoffApps": 1,
-   "playoffWins": 0,
+   "playoffWins": 1,
    "toiletBowls": 0
   },
   {
